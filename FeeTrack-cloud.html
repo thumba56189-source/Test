@@ -16,7 +16,7 @@ import {initializeApp} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-
 import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js';
 import {getFirestore,doc,onSnapshot,runTransaction} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js';
 const app=initializeApp({apiKey:"AIzaSyD69ovNN1cWu-kljn8nbNhh4VLFSs25MYI",authDomain:"feetrack-b16e2.firebaseapp.com",projectId:"feetrack-b16e2",storageBucket:"feetrack-b16e2.firebasestorage.app",messagingSenderId:"820091322953",appId:"1:820091322953:web:3283dfa31d0893c7aab598"});
-const auth=getAuth(app),store=getFirestore(app),ref=doc(store,'feetrack','state'),admin='alypnb1e7EfBJSSxSP5RWtrX8Rg2';
+const auth=getAuth(app),store=getFirestore(app),ref=doc(store,'feetrack','state'),admin='GDSWjPnvRyToVYSF44oN1m6v1q43';
 const el=id=>document.getElementById(id);let unsub,rev=0,busy=false,ready=false,latest=null;
 function lock(v){el('main').inert=v;document.querySelector('nav').inert=v;el('logout').disabled=busy;}
 el('loginBtn').disabled=false;el('loginMsg').textContent='請使用已建立的管理者帳號。';
